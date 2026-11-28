@@ -13,4 +13,13 @@ const orarioApertura = '9:30';
 */
 
 // # Il tuo codice
+const titoloNegozio = document.getElementById(`nome-negozio`);
+const paragrafoNegozio = document.getElementById(`messaggio-benvenuto`);
+
+titoloNegozio.innerText = nomeNegozio; //avevo messo le "" ma se metto le "" mi inserisce nomeNegozio invece
+//essendo variabile non devo mettere "" così mette Libreria Pagine Sparse";
+
+paragrafoNegozio.innerHTML = `Oggi apriamo alle  <strong> ${orarioApertura} </strong>`;
+//per metterlo ingrassetto posso usare strong anche in JS.
+
 
