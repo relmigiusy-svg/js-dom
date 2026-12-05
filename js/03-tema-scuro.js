@@ -27,7 +27,7 @@ pulsante.addEventListener('click', function accendiPulsante() {
     //metto tema chiaro perchè se clicco voglio quello
   }
 
-  else { pulsante.innerText = 'tema scuro' }
+  else { pulsante.innerText = 'Tema scuro' }
 });
 
 //il toggle va fatto sull'elemento a cui vogliamo applicare il tema scuro
