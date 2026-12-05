@@ -7,9 +7,19 @@ const braniPlaylist = ['Azzurro', 'Volare', 'Felicità', 'Sarà perché ti amo',
 /*
   STEPS
   1 - Preparazione: quali elementi della pagina mi servono?
-  2 -
+  2 - gli elementi che mi servono della pagina sono: numero brani e lista brani
   3 -
 */
 
 // # Il tuo codice
 
+const numeroBrani = document.getElementById('numero-brani');
+const listaBrani = document.getElementById('lista-brani');
+
+let canzone = '';
+for (let i = 0; i < braniPlaylist.length; i++) {
+  canzone += `<li>${braniPlaylist[i]}</li>`;
+}
+
+listaBrani.innerHTML = canzone;
+numeroBrani.innerText = `${braniPlaylist.length} brani`
